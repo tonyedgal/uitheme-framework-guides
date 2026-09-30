@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.netlify/
+.output/
+*.log
+.DS_Store
