@@ -6,3 +6,9 @@ dist/
 .output/
 *.log
 .DS_Store
+apps/example-parcel/index.html
+apps/example-bun/index.html
+apps/example-ionify/index.html
+test-results/
+.parcel-cache/
+.ionify/

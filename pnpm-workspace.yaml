@@ -1,0 +1,17 @@
+packages:
+  - apps/*
+
+minimumReleaseAge: 7200
+
+allowBuilds:
+  '@farmfe/core': true
+  '@ionify/ionify': true
+  '@parcel/watcher': true
+  '@swc/core': true
+  core-js: false
+  esbuild: true
+  lmdb: true
+  msgpackr-extract: true
+
+overrides:
+  uitheme-web: file:../worktrees/ui-theme-spa-build-tools/packages/ui-theme

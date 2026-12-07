@@ -1,0 +1,21 @@
+{
+  "name": "example-bun",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/html.mjs && bun --port=5190 ./index.html",
+    "build": "node scripts/html.mjs && bun build ./index.html --outdir dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "uitheme-web": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "example-parcel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/html.mjs && parcel index.html --port 5188",
+    "build": "node scripts/html.mjs && parcel build index.html --dist-dir dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "parcel": "^2.16.4",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "uitheme-web": "^2.2.0"
+  }
+}
