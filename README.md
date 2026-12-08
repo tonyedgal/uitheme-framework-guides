@@ -67,8 +67,8 @@ The check writes `test-results/no-flash/report.json` and two screenshots for eac
 
 ## Local theme package
 
-Until the next release, the workspace installs `uitheme-web` from the local branch at `../worktrees/ui-theme-spa-build-tools/packages/ui-theme`. See `overrides` in `pnpm-workspace.yaml`. Build the package first. Run `pnpm install` again after each rebuild. Remove the override after the release.
+Until the next release, the workspace installs `uitheme-web` from the local branch at `../worktrees/ui-theme-spa-build-tools/packages/ui-theme`. See `overrides` in `pnpm-workspace.yaml`. Build the package first. Run `pnpm install` again after each rebuild. After the release, remove the override. Then change `uitheme-web` to `^2.3.0` in the build tool apps, because 2.2 has no `uitheme-web/vite` entry.
 
 ## Migration test bed
 
-[`migration/`](./migration) keeps the two older apps on `@ui-theme/web`. They test `npx uitheme-web migrate`. Each app is standalone; run `npm install` in its folder.
+[`migration/`](./migration) keeps the two older apps on `@ui-theme/web`. They test `npx uitheme-cli migrate`. Each app is standalone; run `npm install` in its folder.
