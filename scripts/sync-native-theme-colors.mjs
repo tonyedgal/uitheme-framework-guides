@@ -5,7 +5,7 @@ import { format, resolveConfig } from 'prettier';
 
 // This source has flat theme selectors. Match only those blocks and OKLCH colors;
 // leave the web app's layout, fonts, shadows, and animations in its stylesheet.
-const examples = new URL('../', import.meta.url);
+const examples = new URL('../apps/', import.meta.url);
 
 const formatting = await resolveConfig(fileURLToPath(import.meta.url));
 
