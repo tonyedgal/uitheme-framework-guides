@@ -27,7 +27,6 @@ adapter; native preferences use SQLite.
 From the repository root:
 
 ```sh
-pnpm --filter uitheme-rn build
 pnpm --filter example-expo start
 ```
 
@@ -60,7 +59,7 @@ Open **Try screen transitions** from Appearance. Select an effect, then use
 **Play appearance transition** or a palette button. The appearance button supplies
 the origin for circular, heart, and star effects. Reduce Motion applies choices
 immediately. Native system chrome can update outside the captured view tree.
-See the package's [screen acceptance checks](../../../packages/ui-theme-rn/SCREEN-TRANSITION-CHECKS.md).
+See the package's [screen acceptance checks](https://github.com/tonyedgal/ui-theme/blob/main/packages/ui-theme-rn/SCREEN-TRANSITION-CHECKS.md).
 
 Run the cases in [TRANSITION-CHECKS.md](./TRANSITION-CHECKS.md) on each platform.
 Enable Reduce Motion before launch and while the preview is open. Reverse a theme

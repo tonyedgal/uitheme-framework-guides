@@ -2,10 +2,9 @@
 
 Expo SDK 57 example using built `uitheme-rn` entries and Tailwind CSS v4.
 
-From the monorepo root:
+From the repository root:
 
 ```sh
-pnpm --filter uitheme-rn build
 pnpm --filter example-nativewind start
 ```
 
@@ -21,7 +20,7 @@ an independent provider and verifies that existing native palettes still work.
 NativeWind uses 5.0.0-rc.0 plus react-native-css 3.1.0-rc.0 (prerelease).
 Uniwind uses 1.12.2. Each app installs only its chosen styling engine.
 
-`pnpm typecheck`, `pnpm lint`, and `pnpm build` check the example. The export
+`pnpm typecheck` and `pnpm build` check the example. The export
 includes iOS, Android, and web bundles; an export does not establish device QA.
 
 The Transition style section offers Fade, Circle, Wipe, Slide, Split, Heart,
