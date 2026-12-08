@@ -1,15 +1,15 @@
 # UI-Theme framework guides
 
-One small React app for each single-page app build tool. Each app shows how to set up [`uitheme-web`](https://www.npmjs.com/package/uitheme-web) without a light flash on load.
+Example apps for [`uitheme-web`](https://www.npmjs.com/package/uitheme-web) and [`uitheme-rn`](https://www.npmjs.com/package/uitheme-rn). There is one React app for each single-page app build tool, and one app for each supported framework.
 
-The setup guide is [React SPA build tools](https://www.ui-theme.dev/docs/guides/spa-build-tools).
+The setup guides are on [ui-theme.dev](https://www.ui-theme.dev/docs).
 
-## Examples
+## Build tool examples
 
-Every app uses `UIThemeProvider` and the same `src/App.tsx`. Only the way the theme script gets into `<head>` changes.
+The setup guide is [React SPA build tools](https://www.ui-theme.dev/docs/guides/spa-build-tools). Every app uses `UIThemeProvider` and the same `src/App.tsx`. Only the way the theme script gets into `<head>` changes.
 
-| Build tool | Folder                                         | How the script gets into `<head>`                      | Dev port |
-| ---------- | ---------------------------------------------- | ------------------------------------------------------ | -------- |
+| Build tool | Folder                                           | How the script gets into `<head>`                      | Dev port |
+| ---------- | ------------------------------------------------ | ------------------------------------------------------ | -------- |
 | Vite       | [`apps/example-vite`](./apps/example-vite)       | `themeScript()` in `plugins`                           | 5182     |
 | Ionify     | [`apps/example-ionify`](./apps/example-ionify)   | `scripts/html.mjs` writes `index.html` from a template | 5184     |
 | Rspack     | [`apps/example-rspack`](./apps/example-rspack)   | `templateContent` of `HtmlRspackPlugin`                | 5185     |
@@ -21,6 +21,27 @@ Every app uses `UIThemeProvider` and the same `src/App.tsx`. Only the way the th
 | Farm       | [`apps/example-farm`](./apps/example-farm)       | `themeScript()` in `vitePlugins`                       | 5191     |
 
 Each app keeps its theme options in `theme-options.mjs`. The provider and the script read that file, so they always use the same options.
+
+## Framework examples
+
+| Framework            | Folder                                                     | Package                | Dev port |
+| -------------------- | ---------------------------------------------------------- | ---------------------- | -------- |
+| Next.js              | [`apps/example-next`](./apps/example-next)                 | `uitheme-web/react`    | 3000     |
+| TanStack Start       | [`apps/example-tanstack`](./apps/example-tanstack)         | `uitheme-web/react`    | 3000     |
+| TanStack Start (SSR) | [`apps/example-tanstack-ssr`](./apps/example-tanstack-ssr) | `uitheme-web/tanstack` | 3001     |
+| Vue                  | [`apps/example-vue`](./apps/example-vue)                   | `uitheme-web/vue`      | 4180     |
+| Nuxt                 | [`apps/example-nuxt`](./apps/example-nuxt)                 | `uitheme-web/nuxt`     | 4181     |
+| Expo                 | [`apps/example-expo`](./apps/example-expo)                 | `uitheme-rn`           | Expo     |
+| NativeWind           | [`apps/example-nativewind`](./apps/example-nativewind)     | `uitheme-rn`           | Expo     |
+| Uniwind              | [`apps/example-uniwind`](./apps/example-uniwind)           | `uitheme-rn`           | Expo     |
+
+The Vue and Nuxt apps share their screens from [`apps/vue-theme-demo`](./apps/vue-theme-demo). Each app has a README with its own commands.
+
+The Expo, NativeWind, and Uniwind apps use the palettes of the Next.js app. After you change `apps/example-next/app/globals.css`, run:
+
+```sh
+pnpm --filter example-expo sync:colors
+```
 
 ## Run the examples
 
