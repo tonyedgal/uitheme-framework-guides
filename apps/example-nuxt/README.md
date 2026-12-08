@@ -4,7 +4,6 @@ Nuxt 4.6 with Vue 3.5, TypeScript, Tailwind CSS v4, and `uitheme-web/nuxt`. Use 
 
 ```sh
 pnpm install --frozen-lockfile
-pnpm --filter uitheme-web build
 pnpm --filter example-nuxt dev
 ```
 
@@ -18,14 +17,6 @@ pnpm --filter example-nuxt build
 pnpm --filter example-nuxt preview
 ```
 
-See the [package guide](../../../packages/ui-theme/README.md) for module options and browser checks.
+See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/ui-theme/README.md) for module options.
 
 The shared demo keeps its Reka controls in `src/components/ui`. The controls use the module's provider through `uitheme-web/vue`.
-
-Build both examples, then run their production acceptance suite:
-
-```sh
-pnpm --filter example-vue build
-pnpm --filter example-nuxt build
-pnpm --filter uitheme-web exec playwright test --config playwright.vue.config.ts
-```

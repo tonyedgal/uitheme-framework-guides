@@ -4,7 +4,6 @@ Vue 3.5 with Vite, TypeScript, Tailwind CSS v4, and `uitheme-web/vue`.
 
 ```sh
 pnpm install --frozen-lockfile
-pnpm --filter uitheme-web build
 pnpm --filter example-vue dev
 ```
 
@@ -14,12 +13,4 @@ The UI and CSS live in the private `@ui-theme/vue-demo` workspace, shared with t
 
 The shared demo keeps its Reka controls in `src/components/ui`. The controls use `uitheme-web/vue` for theme state and actions.
 
-Use `pnpm --filter example-vue build` to check types and create the production build. See the [package guide](../../../packages/ui-theme/README.md) for the public API and browser checks.
-
-Build both examples, then run the production Vue/Nuxt acceptance suite:
-
-```sh
-pnpm --filter example-vue build
-pnpm --filter example-nuxt build
-pnpm --filter uitheme-web exec playwright test --config playwright.vue.config.ts
-```
+Use `pnpm --filter example-vue build` to check types and create the production build. See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/ui-theme/README.md) for the public API.

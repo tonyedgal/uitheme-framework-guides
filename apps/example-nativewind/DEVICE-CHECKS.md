@@ -15,7 +15,7 @@
   by Git. These checks do not establish release frame rate or physical VoiceOver
   behavior.
 
-Run `pnpm --filter uitheme-rn build`, then start this example. Select a transition
+Start this example. Select a transition
 style and change appearance or a palette. Wait for Ready before the next choice.
 Use a standalone Release build for device performance checks.
 
