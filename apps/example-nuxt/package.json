@@ -7,7 +7,7 @@
     "@ui-theme/vue-demo": "workspace:*",
     "vue": "^3.5.44",
     "nuxt": "^4.6.4",
-    "uitheme-web": "workspace:*"
+    "uitheme-web": "^2.2.1"
   },
   "devDependencies": {
     "typescript": "^6.0.3",

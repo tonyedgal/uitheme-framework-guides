@@ -12,3 +12,5 @@ apps/example-ionify/index.html
 test-results/
 .parcel-cache/
 .ionify/
+.nuxt/
+.output/

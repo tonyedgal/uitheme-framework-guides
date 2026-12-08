@@ -22,7 +22,7 @@
     "react-native-screens": "~4.30.0",
     "react-native-web": "~0.21.4",
     "react-native-worklets": "0.13.0",
-    "uitheme-rn": "workspace:*"
+    "uitheme-rn": "^1.0.4"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
@@ -36,12 +36,11 @@
     "android": "expo run:android",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint .",
     "build": "expo export --platform all",
     "ios:go": "expo start --ios",
     "ios:release": "expo run:ios --configuration Release --device",
     "android:release": "expo run:android --variant release --device",
-    "sync:colors": "node ../scripts/sync-native-theme-colors.mjs"
+    "sync:colors": "node ../../scripts/sync-native-theme-colors.mjs"
   },
   "private": true,
   "expo": {

@@ -9,7 +9,9 @@
     "check:no-flash": "node scripts/no-flash.mjs"
   },
   "devDependencies": {
-    "playwright": "1.64.1"
+    "lightningcss": "1.33.0",
+    "playwright": "1.64.1",
+    "prettier": "^3.9.10"
   },
   "@parcel/resolver-default": {
     "packageExports": true
