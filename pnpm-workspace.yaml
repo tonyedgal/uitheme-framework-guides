@@ -5,6 +5,7 @@ shamefullyHoist: true
 
 minimumReleaseAge: 7200
 minimumReleaseAgeExclude:
+  - '@ui-theme/*'
   - uitheme-rn
   - uitheme-web
 
@@ -23,7 +24,6 @@ allowBuilds:
   vue-demi: true
 
 overrides:
-  uitheme-web: file:../worktrees/ui-theme-spa-build-tools/packages/ui-theme
   yaml@>=2.0.0 <2.8.3: 2.8.3
   esbuild@>=0.27.0 <0.28.1: 0.28.2
   # NativeWind 5 RC loads Metro's Lightning CSS and needs its 1.30 visitor AST.
