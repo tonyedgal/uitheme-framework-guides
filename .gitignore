@@ -14,3 +14,6 @@ test-results/
 .ionify/
 .nuxt/
 .output/
+.svelte-kit/
+.angular/
+apps/example-sveltekit/build/
