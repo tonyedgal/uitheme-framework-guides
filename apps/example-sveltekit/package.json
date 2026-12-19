@@ -1,0 +1,25 @@
+{
+  "name": "example-sveltekit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "node build",
+    "typecheck": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "@ui-theme/core": "^2.4.0",
+    "@ui-theme/svelte": "^2.4.0",
+    "svelte": "^5.46.4"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.4.0",
+    "@sveltejs/kit": "^2.50.0",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "@types/node": "^26.6.11",
+    "svelte-check": "^4.4.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1"
+  }
+}
