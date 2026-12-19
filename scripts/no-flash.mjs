@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import { extname, join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 
-const tools = ['vite', 'farm', 'rsbuild', 'rspack', 'webpack', 'parcel', 'bun', 'ionify', 'esbuild'];
+const tools = ['vite', 'farm', 'rsbuild', 'rspack', 'webpack', 'parcel', 'bun', 'ionify', 'esbuild', 'svelte', 'solid'];
 const only = process.argv.slice(2);
 const root = resolve(import.meta.dirname, '..');
 const output = join(root, 'test-results', 'no-flash');
