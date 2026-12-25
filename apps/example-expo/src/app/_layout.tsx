@@ -43,6 +43,7 @@ function Navigation({
         }}
         screenOptions={{
           headerLargeTitleEnabled: true,
+          statusBarStyle: resolvedTheme === 'dark' ? 'light' : 'dark',
           contentStyle: { backgroundColor: colors.background },
           animation: reducedMotion ? 'fade' : 'default',
         }}

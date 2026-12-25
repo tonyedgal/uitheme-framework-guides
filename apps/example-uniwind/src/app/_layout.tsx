@@ -16,6 +16,7 @@ function Navigation() {
       <Stack
         screenOptions={{
           title: 'uniwind',
+          statusBarStyle: resolvedTheme === 'dark' ? 'light' : 'dark',
           headerStyle: { backgroundColor: colors.surface },
           headerTintColor: String(colors.text),
         }}
