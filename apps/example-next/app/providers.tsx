@@ -1,6 +1,6 @@
 'use client';
 
-import { NextUIThemeProvider } from 'uitheme-web/react';
+import { NextUIThemeProvider } from '@ui-theme/react';
 
 const COLOR_THEMES = [
   'default',

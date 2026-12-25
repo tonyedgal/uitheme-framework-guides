@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import HtmlWebpackPlugin from 'html-webpack-plugin';
-import { getThemeScript } from 'uitheme-web/core';
+import { getThemeScript } from '@ui-theme/core';
 import { themeOptions } from './theme-options.mjs';
 
 export default {

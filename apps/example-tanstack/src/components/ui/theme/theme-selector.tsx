@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { useUITheme } from 'uitheme-web/react';
+import { useUITheme } from '@ui-theme/react';
 import { cn } from '@/lib/utils';
 import * as Select from '@radix-ui/react-select';
 

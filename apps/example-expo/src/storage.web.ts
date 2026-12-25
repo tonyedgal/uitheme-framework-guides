@@ -1,4 +1,4 @@
-import type { ThemeStorage } from 'uitheme-rn';
+import type { ThemeStorage } from '@ui-theme/react-native';
 
 // The browser preview does not need SQLite's WASM or cross-origin isolation.
 const storage: ThemeStorage = {

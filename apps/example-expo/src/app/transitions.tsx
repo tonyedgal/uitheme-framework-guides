@@ -5,12 +5,12 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
   screenTransitionTypes,
   useAnimatedUITheme,
-} from 'uitheme-rn/transitions';
+} from '@ui-theme/react-native/transitions';
 import type {
   ScreenTransitionOptions,
   ScreenTransitionType,
-} from 'uitheme-rn/transitions';
-import { useReducedMotion } from 'uitheme-rn';
+} from '@ui-theme/react-native/transitions';
+import { useReducedMotion } from '@ui-theme/react-native';
 import { tokens } from '@/theme';
 
 export default function TransitionsScreen() {

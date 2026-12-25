@@ -1,6 +1,6 @@
 import { defineConfig } from '@rsbuild/core';
 import { pluginReact } from '@rsbuild/plugin-react';
-import { getThemeScript } from 'uitheme-web/core';
+import { getThemeScript } from '@ui-theme/core';
 import { themeOptions } from './theme-options.mjs';
 
 export default defineConfig({

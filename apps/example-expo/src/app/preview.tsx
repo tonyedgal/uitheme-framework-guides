@@ -1,7 +1,7 @@
 import Animated from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useAnimatedUITheme } from 'uitheme-rn/transitions';
-import { UIThemeSwitcher } from 'uitheme-rn/expo';
+import { useAnimatedUITheme } from '@ui-theme/react-native/transitions';
+import { UIThemeSwitcher } from '@ui-theme/react-native/expo';
 import { tokens } from '@/theme';
 
 export default function PreviewScreen() {

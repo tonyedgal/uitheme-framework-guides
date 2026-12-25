@@ -1,8 +1,8 @@
 'use client';
 
 import * as React from 'react';
-import type { Theme } from 'uitheme-web/react';
-import { useUITheme } from 'uitheme-web/react';
+import type { Theme } from '@ui-theme/react';
+import { useUITheme } from '@ui-theme/react';
 import { cn } from '@/lib/utils';
 import * as TogglePrimitive from '@radix-ui/react-toggle';
 

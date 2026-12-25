@@ -1,4 +1,4 @@
-import { useTanStackUITheme } from 'uitheme-web/react';
+import { useTanStackUITheme } from '@ui-theme/react';
 
 import { Button } from '#/components/ui/button';
 

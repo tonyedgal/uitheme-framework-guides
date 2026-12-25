@@ -6,7 +6,7 @@ import {
   STORAGE_KEY,
   COLOR_STORAGE_KEY,
   type ServerThemeData,
-} from 'uitheme-web/tanstack';
+} from '@ui-theme/react/tanstack';
 
 export const getThemeServerFn = createServerFn().handler((): ServerThemeData =>
   buildServerThemeData(getCookie(STORAGE_KEY), getCookie(COLOR_STORAGE_KEY))

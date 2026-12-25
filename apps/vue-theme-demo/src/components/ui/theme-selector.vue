@@ -11,7 +11,7 @@ import {
   SelectValue,
 } from 'reka-ui';
 import type { AcceptableValue } from 'reka-ui';
-import { useUITheme } from 'uitheme-web/vue';
+import { useUITheme } from '@ui-theme/vue';
 import { cn } from '../../lib/utils';
 
 const props = withDefaults(

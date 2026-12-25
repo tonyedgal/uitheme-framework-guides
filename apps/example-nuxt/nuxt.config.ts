@@ -1,6 +1,6 @@
 export default defineNuxtConfig({
   compatibilityDate: '2026-10-22',
-  modules: ['uitheme-web/nuxt'],
+  modules: ['@ui-theme/vue/nuxt'],
   uiTheme: {
     defaultTheme: 'system',
     colorThemes: [
