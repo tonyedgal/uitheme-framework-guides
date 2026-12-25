@@ -1,4 +1,4 @@
-import type { ThemeStyleScopes } from 'uitheme-rn/uniwind';
+import type { ThemeStyleScopes } from '@ui-theme/react-native/uniwind';
 
 export const palettes = {
   default: { label: 'Default' },

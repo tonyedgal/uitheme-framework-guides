@@ -1,5 +1,5 @@
-import { defaultPalettes, themeTokens } from 'uitheme-rn';
-import type { ThemePalette } from 'uitheme-rn';
+import { defaultPalettes, themeTokens } from '@ui-theme/react-native';
+import type { ThemePalette } from '@ui-theme/react-native';
 import { webPalettes } from './web-palettes';
 
 export { webColorTokens } from './web-palettes';

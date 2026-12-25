@@ -9,8 +9,8 @@
   },
   "dependencies": {
     "@solidjs/web": "^2.0.0",
-    "@ui-theme/core": "^2.4.0",
-    "@ui-theme/solid": "^2.4.0",
+    "@ui-theme/core": "^2.5.0",
+    "@ui-theme/solid": "^2.5.0",
     "solid-js": "^2.0.0"
   },
   "devDependencies": {

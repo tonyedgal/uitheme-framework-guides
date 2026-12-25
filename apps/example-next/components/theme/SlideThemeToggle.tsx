@@ -6,7 +6,7 @@ import {
   useTheme,
   ThemeAnimationType,
   type SlideDirection,
-} from 'uitheme-web/react';
+} from '@ui-theme/react';
 
 interface SlideThemeToggleProps {
   slideDirection?: SlideDirection;

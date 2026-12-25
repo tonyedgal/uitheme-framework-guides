@@ -1,4 +1,4 @@
-import { useUITheme, type Theme } from 'uitheme-web/react';
+import { useUITheme, type Theme } from '@ui-theme/react';
 
 const modes: { value: Theme; label: string }[] = [
   { value: 'light', label: 'Light' },

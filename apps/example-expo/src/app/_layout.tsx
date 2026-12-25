@@ -3,9 +3,9 @@ import { StatusBar } from 'expo-status-bar';
 import * as SplashScreen from 'expo-splash-screen';
 import Storage from '@/storage';
 import { useEffect, useState } from 'react';
-import { UIThemeProvider, useUITheme, useReducedMotion } from 'uitheme-rn';
+import { UIThemeProvider, useUITheme, useReducedMotion } from '@ui-theme/react-native';
 import { palettes } from '@/theme';
-import { UIThemeTransitionProvider } from 'uitheme-rn/transitions';
+import { UIThemeTransitionProvider } from '@ui-theme/react-native/transitions';
 
 void SplashScreen.preventAutoHideAsync();
 

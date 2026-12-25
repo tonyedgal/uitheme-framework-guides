@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { themeScript } from 'uitheme-web/vite';
+import { themeScript } from '@ui-theme/core/vite';
 import { themeOptions } from './theme-options.mjs';
 
 export default defineConfig({

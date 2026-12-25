@@ -8,8 +8,8 @@
     "typecheck": "svelte-check --tsconfig ./tsconfig.json"
   },
   "dependencies": {
-    "@ui-theme/core": "^2.4.0",
-    "@ui-theme/svelte": "^2.4.0",
+    "@ui-theme/core": "^2.5.0",
+    "@ui-theme/svelte": "^2.5.0",
     "svelte": "^5.46.4"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-import type { SlideDirection } from 'uitheme-web/react';
+import type { SlideDirection } from '@ui-theme/react';
 
 export const COLOR_THEMES = [
   'default',

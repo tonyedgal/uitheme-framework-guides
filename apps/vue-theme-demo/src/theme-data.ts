@@ -1,4 +1,4 @@
-import type { SlideDirection } from 'uitheme-web/vue';
+import type { SlideDirection } from '@ui-theme/vue';
 
 export const COLOR_THEMES = [
   'default',

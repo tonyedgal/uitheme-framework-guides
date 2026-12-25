@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { UIThemeProvider } from 'uitheme-web/react';
+import { UIThemeProvider } from '@ui-theme/react';
 import { themeOptions } from '../theme-options.mjs';
 import { App } from './App';
 

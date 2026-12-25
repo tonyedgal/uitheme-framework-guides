@@ -15,7 +15,7 @@ import {
   type SlideDirection,
   useTanStackUITheme,
   useTheme,
-} from 'uitheme-web/react';
+} from '@ui-theme/react';
 
 import { ThemeSelector } from '../ui/theme/theme-selector';
 import { ThemeToggle } from '../ui/theme/theme-toggle';

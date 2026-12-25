@@ -96,7 +96,7 @@ const nativeTokens = Object.fromEntries(
 );
 
 const nativeModule = `// Generated from example-next/app/globals.css. Run pnpm sync:colors.
-import type { ThemeColors, ThemePalette } from 'uitheme-rn';
+import type { ThemeColors, ThemePalette } from '@ui-theme/react-native';
 
 export const webColorTokens = ${JSON.stringify(nativeTokens, null, 2)} as const;
 
@@ -165,7 +165,7 @@ for (const engine of ['nativewind', 'uniwind']) {
     new URL(`example-${engine}/src/global.css`, examples),
     `${css}\n`
   );
-  const manifest = `import type { ThemeStyleScopes } from 'uitheme-rn/${engine}';\n\nexport const palettes = {\n${palettes.map((name) => `  ${name}: { label: '${name === 'default' ? 'Default' : name[0].toUpperCase() + name.slice(1)}' },`).join('\n')}\n};\n\nexport const scopes: ThemeStyleScopes = {\n${palettes.map((name) => `  ${name}: { light: '${name}-light', dark: '${name}-dark' },`).join('\n')}\n};\n`;
+  const manifest = `import type { ThemeStyleScopes } from '@ui-theme/react-native/${engine}';\n\nexport const palettes = {\n${palettes.map((name) => `  ${name}: { label: '${name === 'default' ? 'Default' : name[0].toUpperCase() + name.slice(1)}' },`).join('\n')}\n};\n\nexport const scopes: ThemeStyleScopes = {\n${palettes.map((name) => `  ${name}: { light: '${name}-light', dark: '${name}-dark' },`).join('\n')}\n};\n`;
   await writeGenerated(
     new URL(`example-${engine}/src/theme.ts`, examples),
     manifest
