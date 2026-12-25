@@ -6,8 +6,6 @@ shamefullyHoist: true
 minimumReleaseAge: 7200
 minimumReleaseAgeExclude:
   - '@ui-theme/*'
-  - uitheme-rn
-  - uitheme-web
 
 allowBuilds:
   '@farmfe/core': true

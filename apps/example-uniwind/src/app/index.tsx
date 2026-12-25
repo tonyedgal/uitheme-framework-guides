@@ -6,13 +6,13 @@ import {
   accessibilityValue,
 } from '@expo/ui/swift-ui/modifiers';
 import { semantics } from '@expo/ui/jetpack-compose/modifiers';
-import { UIThemeProvider, useUITheme } from 'uitheme-rn';
-import { UniwindTheme } from 'uitheme-rn/uniwind';
+import { UIThemeProvider, useUITheme } from '@ui-theme/react-native';
+import { UniwindTheme } from '@ui-theme/react-native/uniwind';
 import {
   useAnimatedUITheme,
   screenTransitionTypes,
   type ScreenTransitionType,
-} from 'uitheme-rn/transitions';
+} from '@ui-theme/react-native/transitions';
 
 const transitionLabels: Record<ScreenTransitionType, string> = {
   fade: 'Fade',

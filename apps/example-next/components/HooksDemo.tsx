@@ -20,7 +20,7 @@ import {
   SelectContent,
   SelectItem,
 } from '@/components/ui/select';
-import { SlideDirection } from 'uitheme-web/react';
+import { SlideDirection } from '@ui-theme/react';
 import { useState } from 'react';
 
 export function HooksDemo() {

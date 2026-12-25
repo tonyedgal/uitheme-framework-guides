@@ -2,9 +2,9 @@ import '../global.css';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import Storage from '../storage';
-import { UIThemeProvider, useUITheme } from 'uitheme-rn';
-import { UniwindTheme } from 'uitheme-rn/uniwind';
-import { UIThemeTransitionProvider } from 'uitheme-rn/transitions';
+import { UIThemeProvider, useUITheme } from '@ui-theme/react-native';
+import { UniwindTheme } from '@ui-theme/react-native/uniwind';
+import { UIThemeTransitionProvider } from '@ui-theme/react-native/transitions';
 import { palettes, scopes } from '../theme';
 
 function Navigation() {
@@ -16,6 +16,7 @@ function Navigation() {
       <Stack
         screenOptions={{
           title: 'uniwind',
+          statusBarStyle: resolvedTheme === 'dark' ? 'light' : 'dark',
           headerStyle: { backgroundColor: colors.surface },
           headerTintColor: String(colors.text),
         }}

@@ -1,4 +1,4 @@
-import type { ThemeStyleScopes } from 'uitheme-rn/nativewind';
+import type { ThemeStyleScopes } from '@ui-theme/react-native/nativewind';
 
 export const palettes = {
   default: { label: 'Default' },

@@ -1,5 +1,5 @@
 // Generated from example-next/app/globals.css. Run pnpm sync:colors.
-import type { ThemeColors, ThemePalette } from 'uitheme-rn';
+import type { ThemeColors, ThemePalette } from '@ui-theme/react-native';
 
 export const webColorTokens = {
   default: {

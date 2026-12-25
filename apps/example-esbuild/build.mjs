@@ -1,6 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import * as esbuild from 'esbuild';
-import { getThemeScript } from 'uitheme-web/core';
+import { getThemeScript } from '@ui-theme/core';
 import { themeOptions } from './theme-options.mjs';
 
 mkdirSync('dist', { recursive: true });

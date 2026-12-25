@@ -7,7 +7,7 @@ import {
   type SlideDirection,
   type AnimationPosition,
   type TransitionOptions,
-} from 'uitheme-web/vue';
+} from '@ui-theme/vue';
 
 import ThemeSelector from './ui/theme-selector.vue';
 import ThemeToggle from './ui/theme-toggle.vue';

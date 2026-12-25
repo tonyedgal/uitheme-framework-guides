@@ -1,6 +1,6 @@
 import { defineConfig } from '@farmfe/core';
 import react from '@farmfe/plugin-react';
-import { themeScript } from 'uitheme-web/vite';
+import { themeScript } from '@ui-theme/core/vite';
 import { themeOptions } from './theme-options.mjs';
 
 export default defineConfig({
