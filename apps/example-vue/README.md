@@ -1,6 +1,6 @@
 # UI Theme · Vue
 
-Vue 3.5 with Vite, TypeScript, Tailwind CSS v4, and `uitheme-web/vue`.
+Vue 3.5 with Vite, TypeScript, Tailwind CSS v4, and `@ui-theme/vue`.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -11,6 +11,6 @@ Open http://localhost:4180. The app uses `createUITheme` and a head script for l
 
 The UI and CSS live in the private `@ui-theme/vue-demo` workspace, shared with the Nuxt example. The palettes copy the token blocks from `example-next/app/globals.css`.
 
-The shared demo keeps its Reka controls in `src/components/ui`. The controls use `uitheme-web/vue` for theme state and actions.
+The shared demo keeps its Reka controls in `src/components/ui`. The controls use `@ui-theme/vue` for theme state and actions.
 
-Use `pnpm --filter example-vue build` to check types and create the production build. See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/ui-theme/README.md) for the public API.
+Use `pnpm --filter example-vue build` to check types and create the production build. See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/vue/README.md) for the public API.

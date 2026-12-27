@@ -1,6 +1,6 @@
 # UI-Theme nativewind example
 
-Expo SDK 57 example using built `uitheme-rn` entries and Tailwind CSS v4.
+Expo SDK 58 example using built `@ui-theme/react-native` entries and Tailwind CSS v4.
 
 From the repository root:
 
@@ -18,7 +18,7 @@ and palettes to exercise screen transitions. The nested TypeScript sample uses
 an independent provider and verifies that existing native palettes still work.
 
 NativeWind uses 5.0.0-rc.0 plus react-native-css 3.1.0-rc.0 (prerelease).
-Uniwind uses 1.12.2. Each app installs only its chosen styling engine.
+Uniwind uses 1.13.0. Each app installs only its chosen styling engine.
 
 `pnpm typecheck` and `pnpm build` check the example. The export
 includes iOS, Android, and web bundles; an export does not establish device QA.

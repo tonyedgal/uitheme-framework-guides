@@ -1,6 +1,6 @@
 # UI Theme · Nuxt
 
-Nuxt 4.6 with Vue 3.5, TypeScript, Tailwind CSS v4, and `uitheme-web/nuxt`. Use a supported Node runtime: 22.21+, 24.11+, or 26+ within Nuxt's supported ranges.
+Nuxt 4.6 with Vue 3.5, TypeScript, Tailwind CSS v4, and `@ui-theme/vue/nuxt`. Use a supported Node runtime: 22.21+, 24.11+, or 26+ within Nuxt's supported ranges.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -17,6 +17,6 @@ pnpm --filter example-nuxt build
 pnpm --filter example-nuxt preview
 ```
 
-See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/ui-theme/README.md) for module options.
+See the [package guide](https://github.com/tonyedgal/ui-theme/blob/main/packages/vue/README.md) for module options.
 
-The shared demo keeps its Reka controls in `src/components/ui`. The controls use the module's provider through `uitheme-web/vue`.
+The shared demo keeps its Reka controls in `src/components/ui`. The controls use the module's provider through `@ui-theme/vue`.
