@@ -1,6 +1,6 @@
 # UI-Theme framework guides
 
-Example apps for the [`@ui-theme/*`](https://www.npmjs.com/org/ui-theme) packages, [`uitheme-web`](https://www.npmjs.com/package/uitheme-web), and [`uitheme-rn`](https://www.npmjs.com/package/uitheme-rn). There is one React app for each single-page app build tool, and one app for each supported framework.
+Example apps for the [`@ui-theme/*`](https://www.npmjs.com/org/ui-theme) packages. There is one React app for each single-page app build tool, and one app for each supported framework.
 
 The setup guides are on [ui-theme.dev](https://www.ui-theme.dev/docs).
 
@@ -26,18 +26,18 @@ Each app keeps its theme options in `theme-options.mjs`. The provider and the sc
 
 | Framework            | Folder                                                     | Package                      | Dev port |
 | -------------------- | ---------------------------------------------------------- | ---------------------------- | -------- |
-| Next.js              | [`apps/example-next`](./apps/example-next)                 | `uitheme-web/react`          | 3000     |
-| TanStack Start       | [`apps/example-tanstack`](./apps/example-tanstack)         | `uitheme-web/react`          | 3000     |
-| TanStack Start (SSR) | [`apps/example-tanstack-ssr`](./apps/example-tanstack-ssr) | `uitheme-web/tanstack`       | 3001     |
-| Vue                  | [`apps/example-vue`](./apps/example-vue)                   | `uitheme-web/vue`            | 4180     |
-| Nuxt                 | [`apps/example-nuxt`](./apps/example-nuxt)                 | `uitheme-web/nuxt`           | 4181     |
+| Next.js              | [`apps/example-next`](./apps/example-next)                 | `@ui-theme/react`            | 3000     |
+| TanStack Start       | [`apps/example-tanstack`](./apps/example-tanstack)         | `@ui-theme/react`            | 3000     |
+| TanStack Start (SSR) | [`apps/example-tanstack-ssr`](./apps/example-tanstack-ssr) | `@ui-theme/react/tanstack`   | 3001     |
+| Vue                  | [`apps/example-vue`](./apps/example-vue)                   | `@ui-theme/vue`              | 4180     |
+| Nuxt                 | [`apps/example-nuxt`](./apps/example-nuxt)                 | `@ui-theme/vue/nuxt`         | 4181     |
 | Svelte               | [`apps/example-svelte`](./apps/example-svelte)             | `@ui-theme/svelte`           | 5192     |
 | SvelteKit            | [`apps/example-sveltekit`](./apps/example-sveltekit)       | `@ui-theme/svelte/sveltekit` | 5193     |
 | Solid                | [`apps/example-solid`](./apps/example-solid)               | `@ui-theme/solid`            | 5194     |
 | Angular              | [`apps/example-angular`](./apps/example-angular)           | `@ui-theme/angular`          | 5195     |
-| Expo                 | [`apps/example-expo`](./apps/example-expo)                 | `uitheme-rn`                 | Expo     |
-| NativeWind           | [`apps/example-nativewind`](./apps/example-nativewind)     | `uitheme-rn`                 | Expo     |
-| Uniwind              | [`apps/example-uniwind`](./apps/example-uniwind)           | `uitheme-rn`                 | Expo     |
+| Expo                 | [`apps/example-expo`](./apps/example-expo)                 | `@ui-theme/react-native`     | Expo     |
+| NativeWind           | [`apps/example-nativewind`](./apps/example-nativewind)     | `@ui-theme/react-native`     | Expo     |
+| Uniwind              | [`apps/example-uniwind`](./apps/example-uniwind)           | `@ui-theme/react-native`     | Expo     |
 
 The Vue and Nuxt apps share their screens from [`apps/vue-theme-demo`](./apps/vue-theme-demo). The Svelte, SvelteKit, Solid, and Angular apps show the same page as the build tool examples. Each app has a README with its own commands.
 
